@@ -1,0 +1,1813 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>رسالة خاصة • رأس السنة 2027 ✨</title>
+  <style>
+    /* ==========================================================================
+       1. Reset, Base Velvet Wine Theme & Offline System Typography
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      width: 100%;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-color: #120408;
+      background-image:
+        radial-gradient(circle at 50% 22%, rgba(193, 138, 62, 0.16) 0%, transparent 48%),
+        radial-gradient(circle at 50% 0%, #2d0b16 0%, #1a070d 55%, #120408 100%);
+      background-attachment: fixed;
+      color: #f4e4c1;
+      font-family: "Traditional Arabic", "Amiri", "Geeza Pro", "Segoe UI", Tahoma, sans-serif;
+      direction: rtl;
+      text-align: center;
+      line-height: 1.75;
+    }
+
+    /* Hidden Pure CSS Checkbox Driving Envelope Open/Close (Zero JS Required!) */
+    .env-toggle {
+      position: fixed;
+      top: -9999px;
+      left: -9999px;
+      opacity: 0;
+      width: 0;
+      height: 0;
+      pointer-events: none;
+    }
+
+    /* ==========================================================================
+       2. Non-Blocking Ambient Layer (Hearts, Stars, Golden Dust & Canvas)
+       ========================================================================== */
+    .ambient-layer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    #fx-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 80;
+    }
+
+    /* Floating translucent crimson, rose & gold hearts */
+    .amb-heart {
+      position: absolute;
+      bottom: -44px;
+      pointer-events: none;
+      will-change: transform, opacity;
+      animation: floatHeart linear infinite;
+    }
+    .amb-heart.h1  { left: 6%;  font-size: 16px; color: rgba(240, 201, 122, 0.28); animation-duration: 13s; animation-delay: 0s; }
+    .amb-heart.h2  { left: 16%; font-size: 22px; color: rgba(193, 27, 47, 0.30);  animation-duration: 16s; animation-delay: 2s; }
+    .amb-heart.h3  { left: 28%; font-size: 14px; color: rgba(232, 138, 152, 0.26); animation-duration: 11s; animation-delay: 4s; }
+    .amb-heart.h4  { left: 42%; font-size: 20px; color: rgba(193, 27, 47, 0.26);  animation-duration: 15s; animation-delay: 1s; }
+    .amb-heart.h5  { left: 56%; font-size: 18px; color: rgba(240, 201, 122, 0.24); animation-duration: 12s; animation-delay: 3.5s; }
+    .amb-heart.h6  { left: 68%; font-size: 24px; color: rgba(193, 27, 47, 0.28);  animation-duration: 17s; animation-delay: 5s; }
+    .amb-heart.h7  { left: 80%; font-size: 15px; color: rgba(244, 228, 193, 0.22); animation-duration: 14s; animation-delay: 2.5s; }
+    .amb-heart.h8  { left: 91%; font-size: 19px; color: rgba(232, 138, 152, 0.28); animation-duration: 13.5s; animation-delay: 6s; }
+    .amb-heart.h9  { left: 35%; font-size: 13px; color: rgba(240, 201, 122, 0.22); animation-duration: 10.5s; animation-delay: 7s; }
+    .amb-heart.h10 { left: 74%; font-size: 17px; color: rgba(193, 27, 47, 0.24);  animation-duration: 14.5s; animation-delay: 8s; }
+
+    @keyframes floatHeart {
+      0%   { transform: translate3d(0, 0, 0) rotate(-8deg) scale(0.85); opacity: 0; }
+      14%  { opacity: 0.9; }
+      50%  { transform: translate3d(14px, -55vh, 0) rotate(10deg) scale(1.02); opacity: 0.72; }
+      88%  { opacity: 0.5; }
+      100% { transform: translate3d(-10px, -112vh, 0) rotate(-6deg) scale(1.12); opacity: 0; }
+    }
+
+    /* Gentle twinkling stars */
+    .amb-star {
+      position: absolute;
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: #f5d98e;
+      box-shadow: 0 0 8px 1px rgba(240, 201, 122, 0.8);
+      pointer-events: none;
+      animation: twinkleStar 3.4s ease-in-out infinite;
+    }
+    .amb-star.s1 { top: 8%;  left: 10%; animation-delay: 0.2s; }
+    .amb-star.s2 { top: 14%; left: 86%; animation-delay: 1.0s; width: 4px; height: 4px; }
+    .amb-star.s3 { top: 27%; left: 22%; animation-delay: 2.1s; }
+    .amb-star.s4 { top: 38%; left: 78%; animation-delay: 0.6s; }
+    .amb-star.s5 { top: 52%; left: 12%; animation-delay: 1.8s; width: 4px; height: 4px; }
+    .amb-star.s6 { top: 64%; left: 88%; animation-delay: 2.5s; }
+    .amb-star.s7 { top: 76%; left: 24%; animation-delay: 1.2s; }
+    .amb-star.s8 { top: 84%; left: 70%; animation-delay: 0.4s; width: 4px; height: 4px; }
+    .amb-star.s9 { top: 19%; left: 50%; animation-delay: 1.5s; }
+    .amb-star.s10 { top: 92%; left: 42%; animation-delay: 2.8s; }
+
+    @keyframes twinkleStar {
+      0%, 100% { opacity: 0.18; transform: scale(0.75); }
+      50%      { opacity: 0.95; transform: scale(1.35); }
+    }
+
+    /* Warm golden dust motes */
+    .dust {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 232, 168, 0.85) 0%, transparent 72%);
+      pointer-events: none;
+      animation: driftDust 9s ease-in-out infinite;
+    }
+    .dust.d1 { top: 20%; left: 18%; animation-delay: 0s; }
+    .dust.d2 { top: 44%; left: 62%; animation-delay: 2.2s; width: 5px; height: 5px; }
+    .dust.d3 { top: 66%; left: 32%; animation-delay: 4.1s; }
+    .dust.d4 { top: 30%; left: 84%; animation-delay: 1.4s; width: 6px; height: 6px; }
+    .dust.d5 { top: 78%; left: 76%; animation-delay: 3.3s; }
+
+    @keyframes driftDust {
+      0%, 100% { transform: translate3d(0, 0, 0); opacity: 0.25; }
+      50%      { transform: translate3d(18px, -28px, 0); opacity: 0.78; }
+    }
+
+    /* ==========================================================================
+       3. Top-Left Floating Antique Gold Vinyl Audio Player
+       ========================================================================== */
+    .audio-widget {
+      position: fixed;
+      top: 16px;
+      left: 16px;
+      z-index: 900;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      pointer-events: auto;
+    }
+
+    .music-btn {
+      position: relative;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 2px solid #f0c97a;
+      background: radial-gradient(circle at center, rgba(45, 11, 22, 0.96) 0%, rgba(18, 4, 8, 0.96) 100%);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      touch-action: manipulation;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.65), 0 0 14px rgba(240, 201, 122, 0.28);
+      padding: 0;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .music-btn:active {
+      transform: scale(0.94);
+    }
+
+    .vinyl-disc {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: radial-gradient(
+        circle at center,
+        #f5d98e 0 4px,
+        #8b0f1e 4.5px 9px,
+        #18060b 9.5px 12px,
+        #32121b 12.5px 14px,
+        #0c0306 14.5px 100%
+      );
+      display: block;
+    }
+
+    .music-btn.is-playing {
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.65), 0 0 22px rgba(240, 201, 122, 0.65);
+    }
+    .music-btn.is-playing .vinyl-disc {
+      animation: spinVinyl 3.4s linear infinite;
+    }
+
+    .music-btn.is-paused::after {
+      content: '';
+      position: absolute;
+      width: 28px;
+      height: 2px;
+      background: #f5d98e;
+      transform: rotate(-45deg);
+      border-radius: 2px;
+      box-shadow: 0 0 4px rgba(0, 0, 0, 0.8);
+    }
+
+    @keyframes spinVinyl {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+
+    /* Animated Equalizer Bars beside vinyl */
+    .eq-bars {
+      display: none;
+      align-items: flex-end;
+      gap: 2px;
+      height: 18px;
+      pointer-events: none;
+    }
+    .music-btn.is-playing + .eq-bars {
+      display: flex;
+    }
+    .eq-bar {
+      width: 3px;
+      height: 6px;
+      border-radius: 2px;
+      background: linear-gradient(180deg, #f5d98e, #c11b2f);
+      animation: eqBounce 0.9s ease-in-out infinite;
+    }
+    .eq-bar.b2 { animation-delay: 0.2s; height: 14px; }
+    .eq-bar.b3 { animation-delay: 0.4s; height: 9px; }
+
+    @keyframes eqBounce {
+      0%, 100% { transform: scaleY(0.35); }
+      50%      { transform: scaleY(1); }
+    }
+
+    /* ==========================================================================
+       4. Main Layout Container (Mobile-First, Centered Elegantly on Desktop)
+       ========================================================================== */
+    .page-wrap {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 18px 14px 54px;
+    }
+
+    /* Subtle Top Header Pill with Shimmer Animation */
+    .top-pill {
+      position: relative;
+      display: inline-block;
+      margin: 54px auto 26px;
+      padding: 8px 22px;
+      border-radius: 999px;
+      border: 1px solid rgba(240, 201, 122, 0.7);
+      background: linear-gradient(135deg, rgba(61, 14, 26, 0.82) 0%, rgba(28, 7, 14, 0.88) 100%);
+      color: #f5d98e;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5), 0 0 18px rgba(240, 201, 122, 0.16);
+    }
+    .top-pill::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 80%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 240, 195, 0.32), transparent);
+      transform: skewX(-24deg);
+      animation: pillShimmer 4.2s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes pillShimmer {
+      0%   { left: -120%; }
+      45%  { left: 160%; }
+      100% { left: 160%; }
+    }
+
+    /* ==========================================================================
+       5. PART 1: Antique Vintage Envelope & 3D Crimson Wax Seal
+       ========================================================================== */
+    .envelope-stage {
+      display: block;
+      width: 100%;
+      min-height: 70vh;
+      padding-top: 8px;
+      position: relative;
+      z-index: 20;
+    }
+
+    .envelope-trigger {
+      display: block;
+      position: relative;
+      width: 100%;
+      max-width: 350px;
+      height: 236px;
+      margin: 0 auto;
+      cursor: pointer;
+      touch-action: manipulation;
+      -webkit-user-select: none;
+      user-select: none;
+      perspective: 1200px;
+      -webkit-perspective: 1200px;
+      animation: envFloat 4.4s ease-in-out infinite;
+    }
+
+    @keyframes envFloat {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-7px); }
+    }
+
+    .envelope-body {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 10px;
+      /* Aged parchment fibrous texture via layered CSS gradients */
+      background-color: #d4b483;
+      background-image:
+        radial-gradient(ellipse at 50% 45%, rgba(255, 244, 220, 0.35) 0%, transparent 65%),
+        radial-gradient(circle at 12% 18%, rgba(120, 74, 34, 0.16) 0%, transparent 32%),
+        radial-gradient(circle at 86% 80%, rgba(92, 52, 22, 0.20) 0%, transparent 38%),
+        linear-gradient(155deg, #e8d5b5 0%, #d4b483 52%, #b89362 100%);
+      box-shadow:
+        0 26px 56px rgba(0, 0, 0, 0.78),
+        0 0 0 1px rgba(156, 121, 30, 0.6),
+        inset 0 0 38px rgba(92, 52, 22, 0.32);
+      overflow: hidden;
+    }
+
+    /* Inner dark crimson/gold pocket lining visible behind flap */
+    .env-lining {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 60%;
+      background:
+        repeating-linear-gradient(45deg, rgba(240, 201, 122, 0.10) 0 6px, transparent 6px 14px),
+        linear-gradient(180deg, #5d0812 0%, #2d0b16 100%);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* Rising mini parchment letter peeking inside */
+    .env-peek-letter {
+      position: absolute;
+      bottom: 14px;
+      left: 6%;
+      width: 88%;
+      height: 76%;
+      border-radius: 6px;
+      background: linear-gradient(180deg, #fbf0d8 0%, #ecd6ab 100%);
+      border: 1px solid rgba(156, 121, 30, 0.55);
+      box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.25);
+      z-index: 2;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: transform 0.75s cubic-bezier(0.22, 0.85, 0.32, 1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding-top: 18px;
+      color: #5d0812;
+      font-size: 0.95rem;
+      font-weight: bold;
+    }
+
+    /* Side & Bottom Triangular Vintage Folds */
+    .env-fold-left {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, #ecd8b8 0%, #c8a26e 100%);
+      clip-path: polygon(0 0, 50% 53%, 0 100%);
+      -webkit-clip-path: polygon(0 0, 50% 53%, 0 100%);
+      z-index: 3;
+      pointer-events: none;
+    }
+    .env-fold-right {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(240deg, #ecd8b8 0%, #be9763 100%);
+      clip-path: polygon(100% 0, 50% 53%, 100% 100%);
+      -webkit-clip-path: polygon(100% 0, 50% 53%, 100% 100%);
+      z-index: 3;
+      pointer-events: none;
+    }
+    .env-fold-bottom {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, #b89362 0%, #e8d5b5 88%);
+      clip-path: polygon(0 100%, 50% 44%, 100% 100%);
+      -webkit-clip-path: polygon(0 100%, 50% 44%, 100% 100%);
+      z-index: 4;
+      pointer-events: none;
+      box-shadow: inset 0 2px 6px rgba(92, 52, 22, 0.25);
+    }
+
+    /* Subtle Gold Ribbon Border around bottom pocket */
+    .env-gold-border {
+      position: absolute;
+      inset: 7px;
+      border: 1px solid rgba(184, 138, 48, 0.55);
+      border-radius: 6px;
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    /* Inline SVG Corner Filigree on Envelope */
+    .env-corner {
+      position: absolute;
+      width: 28px;
+      height: 28px;
+      z-index: 5;
+      pointer-events: none;
+      opacity: 0.72;
+    }
+    .env-corner.bl { bottom: 8px; left: 8px; transform: rotate(180deg); }
+    .env-corner.br { bottom: 8px; right: 8px; transform: scaleX(-1) rotate(180deg); }
+
+    /* Vintage Postmark Stamp (2027 • 01 JAN) */
+    .postmark {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      z-index: 6;
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      opacity: 0.72;
+      transform: rotate(-8deg);
+    }
+    .postmark-circle {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 1.5px dashed #5d0812;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #5d0812;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      font-size: 9px;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    /* Vintage Recipient Address */
+    .env-recipient {
+      position: absolute;
+      bottom: 16px;
+      right: 18px;
+      z-index: 6;
+      pointer-events: none;
+      text-align: right;
+      color: #4a2912;
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-shadow: 0 1px 0 rgba(255, 245, 224, 0.65);
+    }
+    .env-recipient span {
+      display: block;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #7c4d24;
+      margin-top: -2px;
+    }
+
+    /* 3D Rotating Top Flap */
+    .env-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 60%;
+      background: linear-gradient(180deg, #b89362 0%, #e8d5b5 62%, #dcc092 100%);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      -webkit-clip-path: polygon(0 0, 100% 0, 50% 100%);
+      transform-origin: top center;
+      -webkit-transform-origin: top center;
+      transform: rotateX(0deg);
+      transition: transform 0.85s cubic-bezier(0.32, 0.12, 0.25, 1);
+      z-index: 7;
+      pointer-events: none;
+      filter: drop-shadow(0 6px 8px rgba(48, 22, 8, 0.35));
+    }
+
+    /* Wax Seal Shockwave Ripple Ring */
+    .seal-ripple {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 82px;
+      height: 82px;
+      margin-top: -41px;
+      margin-left: -41px;
+      border-radius: 50%;
+      border: 2px solid #f0c97a;
+      opacity: 0;
+      z-index: 8;
+      pointer-events: none;
+    }
+
+    /* Realistic 3D Glossy Crimson Wax Seal */
+    .wax-seal {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 82px;
+      height: 82px;
+      margin-top: -41px;
+      margin-left: -41px;
+      z-index: 9;
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: sealGlowPulse 2.4s ease-in-out infinite;
+      transition: transform 0.5s ease, opacity 0.45s ease;
+    }
+    .wax-seal-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.65));
+    }
+    .wax-seal-content {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #f5d98e;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+    }
+    .wax-heart {
+      font-size: 21px;
+      line-height: 1;
+      margin-bottom: 1px;
+    }
+    .wax-year {
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+    }
+
+    @keyframes sealGlowPulse {
+      0%, 100% { transform: scale(1); filter: drop-shadow(0 0 6px rgba(240, 201, 122, 0.35)); }
+      50%      { transform: scale(1.07); filter: drop-shadow(0 0 18px rgba(240, 201, 122, 0.75)); }
+    }
+
+    /* Inviting Handwritten-Style Hint below Envelope */
+    .env-hint {
+      margin-top: 26px;
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #f5d98e;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+      animation: hintBreathe 2.2s ease-in-out infinite;
+    }
+
+    @keyframes hintBreathe {
+      0%, 100% { opacity: 0.72; transform: translateY(0); }
+      50%      { opacity: 1; transform: translateY(-3px); }
+    }
+
+    /* ==========================================================================
+       6. Pure CSS Reveal Transition When #env-open Is Checked
+       ========================================================================== */
+    .story-container {
+      display: none;
+      width: 100%;
+    }
+
+    #env-open:checked ~ .page-wrap .envelope-stage .envelope-trigger {
+      animation: none;
+    }
+    #env-open:checked ~ .page-wrap .envelope-stage .env-flap {
+      transform: rotateX(180deg);
+    }
+    #env-open:checked ~ .page-wrap .envelope-stage .env-peek-letter {
+      transform: translateY(-32px);
+    }
+    #env-open:checked ~ .page-wrap .envelope-stage .wax-seal {
+      transform: scale(0.45) rotate(18deg);
+      opacity: 0;
+    }
+    #env-open:checked ~ .page-wrap .envelope-stage .seal-ripple {
+      animation: rippleOut 0.65s ease-out forwards;
+    }
+    @keyframes rippleOut {
+      0%   { opacity: 0.95; transform: scale(1); }
+      100% { opacity: 0; transform: scale(2.8); }
+    }
+
+    /* Hide closed envelope stage & smoothly unfold full story */
+    #env-open:checked ~ .page-wrap .envelope-stage {
+      display: none;
+    }
+    #env-open:checked ~ .page-wrap .story-container {
+      display: block;
+      animation: storyUnfold 0.85s cubic-bezier(0.22, 0.85, 0.32, 1) both;
+    }
+
+    @keyframes storyUnfold {
+      0%   { opacity: 0; transform: translateY(34px) scale(0.96); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* ==========================================================================
+       7. PART 2: Unfolded Vintage Parchment Love Letter Card
+       ========================================================================== */
+    .letter-banner {
+      display: inline-block;
+      margin: 0 auto 14px;
+      padding: 6px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(240, 201, 122, 0.65);
+      background: rgba(93, 8, 18, 0.72);
+      color: #f5d98e;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .letter-card {
+      position: relative;
+      width: 100%;
+      margin: 0 auto;
+      padding: 34px 22px 30px;
+      border-radius: 14px;
+      background-color: #f2e1bf;
+      background-image:
+        radial-gradient(ellipse at 50% 10%, rgba(255, 250, 238, 0.7) 0%, transparent 60%),
+        radial-gradient(circle at 8% 88%, rgba(130, 82, 38, 0.14) 0%, transparent 35%),
+        linear-gradient(178deg, #faf0d8 0%, #f1dfb9 54%, #e5c894 100%);
+      color: #3b2618;
+      border: 2px solid #b38a36;
+      box-shadow:
+        0 26px 60px rgba(0, 0, 0, 0.78),
+        inset 0 0 38px rgba(120, 74, 34, 0.24);
+    }
+
+    .letter-card::before {
+      content: '';
+      position: absolute;
+      inset: 9px;
+      border: 1px solid rgba(156, 121, 30, 0.55);
+      border-radius: 8px;
+      pointer-events: none;
+    }
+
+    /* Corner SVG Filigree Flourishes */
+    .card-corner {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      pointer-events: none;
+      opacity: 0.85;
+    }
+    .card-corner.tl { top: 10px; left: 10px; }
+    .card-corner.tr { top: 10px; right: 10px; transform: scaleX(-1); }
+    .card-corner.bl { bottom: 10px; left: 10px; transform: scaleY(-1); }
+    .card-corner.br { bottom: 10px; right: 10px; transform: scale(-1); }
+
+    .letter-heading {
+      font-size: 1.56rem;
+      font-weight: 800;
+      color: #5d0812;
+      margin-bottom: 6px;
+      line-height: 1.4;
+    }
+
+    .ornament-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 12px auto 18px;
+      width: 72%;
+      color: #9c791e;
+      font-size: 0.95rem;
+    }
+    .ornament-divider::before,
+    .ornament-divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #9c791e, transparent);
+    }
+
+    .letter-body {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+    }
+    .letter-body p {
+      font-size: 1.15rem;
+      line-height: 2.08;
+      color: #3b2618;
+      margin-bottom: 14px;
+    }
+    .letter-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .scroll-cue {
+      margin: 22px auto 6px;
+      color: #f5d98e;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      opacity: 0.9;
+      animation: bounceCue 2s ease-in-out infinite;
+    }
+    .scroll-cue-arrow {
+      display: block;
+      font-size: 1.3rem;
+      line-height: 1.2;
+      margin-top: 2px;
+    }
+
+    @keyframes bounceCue {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(6px); }
+    }
+
+    /* ==========================================================================
+       8. PART 3: Live Relationship Counter Card (Since 24.10.2024)
+       ========================================================================== */
+    .counter-card {
+      position: relative;
+      margin: 18px auto 0;
+      padding: 26px 14px 24px;
+      border-radius: 18px;
+      background: linear-gradient(165deg, rgba(61, 14, 26, 0.92) 0%, rgba(22, 6, 12, 0.96) 100%);
+      border: 1.5px solid #f0c97a;
+      box-shadow: 0 22px 52px rgba(0, 0, 0, 0.75), inset 0 0 26px rgba(240, 201, 122, 0.08);
+    }
+
+    .counter-title {
+      font-size: 1.36rem;
+      font-weight: 800;
+      color: #f5d98e;
+      margin-bottom: 6px;
+    }
+
+    .counter-summary-pill {
+      display: inline-block;
+      margin-bottom: 16px;
+      padding: 5px 16px;
+      border-radius: 999px;
+      background: rgba(193, 27, 47, 0.28);
+      border: 1px solid rgba(240, 201, 122, 0.55);
+      color: #f4e4c1;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .counter-grid {
+      display: table;
+      width: 100%;
+      border-spacing: 7px 0;
+      margin-bottom: 18px;
+    }
+    .counter-box {
+      display: table-cell;
+      width: 25%;
+      padding: 12px 4px;
+      border-radius: 12px;
+      background: linear-gradient(180deg, rgba(139, 15, 30, 0.42) 0%, rgba(36, 9, 18, 0.75) 100%);
+      border: 1px solid rgba(240, 201, 122, 0.65);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.42);
+      vertical-align: middle;
+    }
+    .counter-num {
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #f5d98e;
+      direction: ltr;
+      line-height: 1.25;
+    }
+    .counter-lbl {
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      font-size: 0.76rem;
+      color: #f4e4c1;
+      margin-top: 2px;
+    }
+
+    .forever-banner {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 9px 28px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #b81d2f 0%, #7d0c19 55%, #4a0710 100%);
+      border: 1.5px solid #f5d98e;
+      color: #fff6df;
+      font-size: 1.3rem;
+      font-weight: 800;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55), 0 0 22px rgba(240, 201, 122, 0.35);
+      position: relative;
+      overflow: hidden;
+    }
+    .forever-heart {
+      display: inline-block;
+      animation: heartbeat 1.4s ease-in-out infinite;
+    }
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      18%      { transform: scale(1.22); }
+      34%      { transform: scale(0.95); }
+      52%      { transform: scale(1.16); }
+    }
+
+    /* ==========================================================================
+       9. PART 4: Winding Golden Thread & 4 Hanging Polaroid Frames
+       ========================================================================== */
+    .memories-timeline {
+      position: relative;
+      width: 100%;
+      padding: 36px 0 22px;
+    }
+
+    .thread-svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+      filter: drop-shadow(0 0 7px rgba(240, 201, 122, 0.72));
+    }
+
+    .polaroid-item {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      margin: 34px 0;
+      display: flex;
+      /* Always visible by default so nothing ever gets stuck hidden in QuickEdit */
+      opacity: 1;
+      transition: transform 0.65s ease, opacity 0.65s ease;
+    }
+    .polaroid-item.pos-right { justify-content: flex-start; }
+    .polaroid-item.pos-left  { justify-content: flex-end; }
+
+    /* Glowing pearl knot where frame meets golden thread */
+    .thread-knot {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      margin-left: -9px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #fff5d6 0%, #f0c97a 55%, #b38a36 100%);
+      box-shadow: 0 0 12px rgba(240, 201, 122, 0.9);
+      z-index: 6;
+      pointer-events: none;
+      animation: knotPulse 2.4s ease-in-out infinite;
+    }
+    @keyframes knotPulse {
+      0%, 100% { transform: scale(1); }
+      50%      { transform: scale(1.22); }
+    }
+
+    .polaroid-card {
+      position: relative;
+      width: 84%;
+      max-width: 295px;
+      background: linear-gradient(180deg, #fcf4e3 0%, #f2e4c7 100%);
+      padding: 12px 12px 16px;
+      border-radius: 5px;
+      box-shadow: 0 18px 38px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(179, 138, 54, 0.42);
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .polaroid-card.tilt-1 { transform: rotate(-4deg); }
+    .polaroid-card.tilt-2 { transform: rotate(3.5deg); }
+    .polaroid-card.tilt-3 { transform: rotate(-3deg); }
+    .polaroid-card.tilt-4 { transform: rotate(4deg); }
+
+    .polaroid-card:hover,
+    .polaroid-card:active {
+      transform: rotate(0deg) scale(1.03);
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.85), 0 0 20px rgba(240, 201, 122, 0.32);
+    }
+
+    /* Realistic tiny wooden clothespin */
+    .clothespin {
+      position: absolute;
+      top: -20px;
+      left: 50%;
+      margin-left: -6px;
+      width: 12px;
+      height: 30px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, #9d6f3b 0%, #d4a66a 45%, #8f6331 100%);
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.48);
+      z-index: 5;
+      pointer-events: none;
+    }
+    .clothespin::after {
+      content: '';
+      position: absolute;
+      top: 12px;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: #47321d;
+    }
+
+    .photo-frame {
+      position: relative;
+      width: 100%;
+      height: 205px;
+      border-radius: 3px;
+      overflow: hidden;
+      background: #240810;
+      border: 1px solid rgba(92, 52, 22, 0.2);
+    }
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo-placeholder {
+      position: absolute;
+      inset: 0;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      background: radial-gradient(circle at center, #4a1222 0%, #20070e 100%);
+      color: #f5d98e;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      border: 1px dashed rgba(240, 201, 122, 0.55);
+    }
+    .photo-placeholder svg {
+      width: 44px;
+      height: 44px;
+      margin-bottom: 8px;
+      opacity: 0.9;
+    }
+    .ph-label {
+      font-size: 0.85rem;
+      color: #f4e4c1;
+    }
+    .ph-file {
+      margin-top: 4px;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: rgba(240, 201, 122, 0.16);
+      border: 1px solid rgba(240, 201, 122, 0.5);
+      color: #f5d98e;
+      font-size: 0.8rem;
+      font-weight: 700;
+      direction: ltr;
+    }
+
+    .polaroid-caption {
+      margin-top: 10px;
+      color: #3b2618;
+      font-size: 1.12rem;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+    .polaroid-sub {
+      color: #7c5230;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      font-size: 0.78rem;
+      margin-top: 2px;
+    }
+
+    /* ==========================================================================
+       10. PART 5: Egyptian Closing Card, Shimmering "دوسي هنا" Button & Replay
+       ========================================================================== */
+    .end-seal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 52px;
+      height: 52px;
+      margin: 4px auto -24px;
+      position: relative;
+      z-index: 6;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #c11b2f 0%, #8b0f1e 60%, #4e0710 100%);
+      border: 2px solid #f5d98e;
+      color: #f5d98e;
+      font-size: 22px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.65), 0 0 18px rgba(240, 201, 122, 0.45);
+      animation: heartbeat 1.8s ease-in-out infinite;
+    }
+
+    .closing-card {
+      position: relative;
+      padding: 40px 22px 28px;
+      border-radius: 16px;
+      background-color: #f2e1bf;
+      background-image:
+        radial-gradient(ellipse at 50% 0%, rgba(255, 248, 228, 0.65) 0%, transparent 60%),
+        linear-gradient(175deg, #fbf0d8 0%, #e5c894 100%);
+      color: #3b2618;
+      border: 2px solid #f0c97a;
+      box-shadow: 0 26px 58px rgba(0, 0, 0, 0.78), inset 0 0 28px rgba(130, 82, 38, 0.22);
+    }
+
+    .closing-title {
+      font-size: 1.52rem;
+      font-weight: 800;
+      color: #5d0812;
+      margin-bottom: 12px;
+    }
+
+    .closing-text {
+      font-size: 1.16rem;
+      line-height: 2.05;
+      color: #3b2618;
+      margin-bottom: 24px;
+    }
+
+    /* Pulsing Shimmering Romantic YouTube Button ("دوسي هنا") */
+    .yt-btn {
+      position: relative;
+      display: inline-block;
+      padding: 14px 46px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #c11b2f 0%, #8b0f1e 55%, #5d0812 100%);
+      border: 2px solid #f5d98e;
+      color: #fff6df;
+      text-decoration: none;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      font-size: 1.16rem;
+      font-weight: 800;
+      overflow: hidden;
+      touch-action: manipulation;
+      box-shadow: 0 10px 28px rgba(93, 8, 18, 0.65), 0 0 24px rgba(240, 201, 122, 0.45);
+      animation: btnGlow 2.4s ease-in-out infinite;
+      transition: transform 0.2s ease;
+    }
+    .yt-btn::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 65%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 240, 195, 0.45), transparent);
+      transform: skewX(-24deg);
+      animation: btnSweep 3s ease-in-out infinite;
+      pointer-events: none;
+    }
+    .yt-btn:active {
+      transform: scale(0.95);
+    }
+
+    @keyframes btnGlow {
+      0%, 100% { box-shadow: 0 10px 28px rgba(93, 8, 18, 0.65), 0 0 14px rgba(240, 201, 122, 0.35); }
+      50%      { box-shadow: 0 12px 34px rgba(93, 8, 18, 0.85), 0 0 28px rgba(240, 201, 122, 0.72); }
+    }
+    @keyframes btnSweep {
+      0%   { left: -120%; }
+      50%  { left: 160%; }
+      100% { left: 160%; }
+    }
+
+    .replay-btn {
+      display: inline-block;
+      margin-top: 22px;
+      padding: 9px 22px;
+      border-radius: 999px;
+      background: rgba(93, 8, 18, 0.08);
+      border: 1px solid rgba(93, 8, 18, 0.42);
+      color: #4a2912;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .footer-note {
+      margin-top: 28px;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      font-size: 0.78rem;
+      color: rgba(244, 228, 193, 0.58);
+      letter-spacing: 0.4px;
+    }
+
+    /* ==========================================================================
+       11. Sleek Zoomed Lightbox Modal
+       ========================================================================== */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 950;
+      background: rgba(12, 4, 8, 0.94);
+      padding: 20px;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+    }
+    .lightbox.is-open {
+      display: flex;
+      animation: lbFade 0.25s ease both;
+    }
+    @keyframes lbFade {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    .lightbox-close {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1.5px solid #f5d98e;
+      background: #1f080e;
+      color: #f5d98e;
+      font-size: 26px;
+      line-height: 38px;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    .lightbox-img {
+      max-width: 92%;
+      max-height: 70vh;
+      border-radius: 8px;
+      border: 2px solid #f0c97a;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.85);
+    }
+    .lightbox-cap {
+      margin-top: 14px;
+      color: #f5d98e;
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Song (Place song.mp3 beside index.html) -->
+  <audio id="bg-music" src="song.mp3" loop preload="auto"></audio>
+
+  <!-- Pure CSS Checkbox Toggle (MUST stay before .page-wrap) -->
+  <input type="checkbox" id="env-open" class="env-toggle" hidden />
+
+  <!-- Continuous Ambient Hearts, Stars & Golden Dust (pointer-events: none) -->
+  <div class="ambient-layer" aria-hidden="true">
+    <span class="amb-heart h1">❤</span>
+    <span class="amb-heart h2">♥</span>
+    <span class="amb-heart h3">❤</span>
+    <span class="amb-heart h4">♥</span>
+    <span class="amb-heart h5">❤</span>
+    <span class="amb-heart h6">♥</span>
+    <span class="amb-heart h7">❤</span>
+    <span class="amb-heart h8">♥</span>
+    <span class="amb-heart h9">❤</span>
+    <span class="amb-heart h10">♥</span>
+
+    <span class="amb-star s1"></span>
+    <span class="amb-star s2"></span>
+    <span class="amb-star s3"></span>
+    <span class="amb-star s4"></span>
+    <span class="amb-star s5"></span>
+    <span class="amb-star s6"></span>
+    <span class="amb-star s7"></span>
+    <span class="amb-star s8"></span>
+    <span class="amb-star s9"></span>
+    <span class="amb-star s10"></span>
+
+    <span class="dust d1"></span>
+    <span class="dust d2"></span>
+    <span class="dust d3"></span>
+    <span class="dust d4"></span>
+    <span class="dust d5"></span>
+  </div>
+
+  <!-- Lightweight ES5 Canvas for Sparks, Petals & Fireworks -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Top-Left Floating Antique Gold Vinyl Audio Player -->
+  <div class="audio-widget">
+    <button type="button" id="music-toggle" class="music-btn is-paused" onclick="toggleMusic(event)" aria-label="تشغيل أو إيقاف الأغنية">
+      <span class="vinyl-disc" aria-hidden="true"></span>
+    </button>
+    <div class="eq-bars" aria-hidden="true">
+      <span class="eq-bar b1"></span>
+      <span class="eq-bar b2"></span>
+      <span class="eq-bar b3"></span>
+    </div>
+  </div>
+
+  <div class="page-wrap">
+
+    <div class="top-pill">رسالة خاصة • رأس السنة 2027 ✨</div>
+
+    <!-- ======================================================================
+         PART 1: ANTIQUE VINTAGE ENVELOPE & 3D WAX SEAL
+         ====================================================================== -->
+    <section class="envelope-stage">
+      <label for="env-open" class="envelope-trigger" id="env-label" onclick="handleEnvelopeOpen(event)">
+        <div class="envelope-body">
+          <div class="env-lining"></div>
+          <div class="env-peek-letter">رسالة من القلب ❤️</div>
+          <div class="env-fold-left"></div>
+          <div class="env-fold-right"></div>
+          <div class="env-fold-bottom"></div>
+          <div class="env-gold-border"></div>
+
+          <!-- Corner SVG Filigree Ornaments -->
+          <svg class="env-corner bl" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M2 2 H18 M2 2 V18 M6 6 C11 6 12 11 12 16 M6 6 C6 11 11 12 16 12" stroke="#9c791e" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <svg class="env-corner br" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M2 2 H18 M2 2 V18 M6 6 C11 6 12 11 12 16 M6 6 C6 11 11 12 16 12" stroke="#9c791e" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+
+          <!-- Vintage Postmark Stamp -->
+          <div class="postmark" aria-hidden="true">
+            <div class="postmark-circle">
+              <span>2027</span>
+              <span>01 JAN</span>
+            </div>
+          </div>
+
+          <!-- Recipient Label -->
+          <div class="env-recipient">
+            إلى أغلى إنسانة ❤️
+            <span>خاصة جداً • رأس السنة</span>
+          </div>
+
+          <!-- 3D Top Flap -->
+          <div class="env-flap"></div>
+
+          <!-- Expanding Gold Shockwave Ripple -->
+          <div class="seal-ripple"></div>
+
+          <!-- Glossy 3D Irregular Crimson Wax Seal -->
+          <div class="wax-seal" id="wax-seal">
+            <svg class="wax-seal-svg" viewBox="0 0 100 100" aria-hidden="true">
+              <defs>
+                <radialGradient id="waxGrad" cx="34%" cy="28%" r="72%">
+                  <stop offset="0%" stop-color="#d6283c" />
+                  <stop offset="48%" stop-color="#8b0f1e" />
+                  <stop offset="100%" stop-color="#4d060f" />
+                </radialGradient>
+              </defs>
+              <path d="M50,4 C62,3 73,10 81,18 C90,27 96,38 95,51 C94,63 87,74 78,83 C69,92 58,97 46,95 C33,93 22,87 14,77 C6,67 3,55 5,42 C7,30 14,19 24,12 C32,6 41,5 50,4 Z" fill="url(#waxGrad)" stroke="#f0c97a" stroke-width="2" />
+              <circle cx="50" cy="50" r="34" fill="none" stroke="rgba(245,217,142,0.58)" stroke-width="1.4" />
+              <ellipse cx="36" cy="27" rx="11" ry="5" fill="rgba(255,220,220,0.22)" transform="rotate(-24 36 27)" />
+            </svg>
+            <div class="wax-seal-content">
+              <span class="wax-heart">❤</span>
+              <span class="wax-year">2027</span>
+            </div>
+          </div>
+        </div>
+      </label>
+
+      <div class="env-hint">اضغطي على ختم الشمع لفتح الرسالة 💌</div>
+    </section>
+
+    <!-- ======================================================================
+         REVEALED STORY (Auto-shown via #env-open:checked)
+         ====================================================================== -->
+    <div class="story-container">
+
+      <!-- Top Banner -->
+      <div class="letter-banner">كل سنة وإنتي طيبة يا أغلى حاجة في حياتي • 2027</div>
+
+      <!-- PART 2: Exact Verbatim Vintage Parchment Love Letter -->
+      <article class="letter-card">
+        <svg class="card-corner tl" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M2 2 H20 M2 2 V20 M7 7 C13 7 13 14 13 18 M7 7 C7 13 14 13 18 13" stroke="#9c791e" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <svg class="card-corner tr" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M2 2 H20 M2 2 V20 M7 7 C13 7 13 14 13 18 M7 7 C7 13 14 13 18 13" stroke="#9c791e" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <svg class="card-corner bl" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M2 2 H20 M2 2 V20 M7 7 C13 7 13 14 13 18 M7 7 C7 13 14 13 18 13" stroke="#9c791e" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <svg class="card-corner br" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M2 2 H20 M2 2 V20 M7 7 C13 7 13 14 13 18 M7 7 C7 13 14 13 18 13" stroke="#9c791e" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+
+        <h1 class="letter-heading">رسالة من القلب • ٢٠٢٧</h1>
+        <div class="ornament-divider">❦</div>
+
+        <div class="letter-body">
+          <p>أنا بحب وجودك في يومي، حتى لو كل اللي بينا مجرد شوية كلام بنحكيه لبعض ❤️ فيه راحة غريبة بحسها وأنا بتكلم معاكي، كأن الدنيا بتهدى شوية من دوشتها 🤍 بحب إنك بقيتي من الناس اللي بحب أحكيلهم تفاصيل يومي من غير ما أفكر هقول إيه 🫶🏻 أوقات رسالة صغيرة منك بتخليني أبتسم من غير ما أحس، وده لوحده كفاية يفرحني ❤️ أنا مش محتاج كل يوم يكون مميز، كفاية يكون فيه وقت حلو نتكلم فيه سوا 🌸 بحب ضحكتك العفوية، خصوصًا لما تضحكي على حاجة بسيطة ومش قادرة توقفي 😂❤️ فيه تفاصيل صغيرة فيكي بتفضل في بالي حتى بعد ما الكلام بينا يخلص 🤍 أجمل حاجة إن الواحد يلاقي شخص يقدر يكون معاه على طبيعته من غير ما يمثل 🫂</p>
+          <p>أنا بحب لما تحكيلي عن يومك، حتى لو شايفة إن الحكايات دي عادية ومفيهاش حاجة ❤️ وجودك بيضيف لليوم إحساس حلو، من غير ما تحتاجي تعملي أي حاجة مخصوص 🌷 بحب إننا نقدر نهزر ونتكلم بجد في نفس الوقت، من غير ما نحس إن فيه حاجة متكلفة بينا 😊 نفسي نفضل دايمًا مرتاحين وإحنا بنتكلم، حتى لو اختلفنا في وجهات النظر 🤍 أنا مش بدور على علاقة مثالية، أنا بدور على علاقة حقيقية فيها تفاهم وراحة وصدق ❤️ بحب لما ألاقيكي فاكرة تفصيلة صغيرة قلتها من فترة، بحس وقتها إن كلامي فارق معاكي 🥹 ساعات أحلى اللحظات بتكون مكالمة عادية من غير مناسبة ولا كلام مترتب 📱❤️ أنا مبسوط إن فيه حد بقيت أحب أشاركه الحاجات الحلوة اللي بتحصل في يومي 🌸</p>
+          <p>بحب شخصيتك وطريقتك في التفكير، وبحب لما نتكلم وأكتشف فيكي حاجة جديدة 🤍 نفسي نكون لبعض مساحة هادية نرجعلها بعد يوم طويل ومتعب 🫂 مش لازم نتكلم طول الوقت عشان نحس إننا قريبين، المهم نكون صادقين مع بعض ❤️ فيه حاجات كتير ممكن تتنسي مع الوقت، بس الإحساس الحلو اللي بيسيبُه شخص فينا بيفضل 🌹 أنا بحب لما تكوني مبسوطة وتحكيلي إيه اللي فرحك، حتى لو كان موقف بسيط جدًا 😊❤️ وبحب كمان لما تتكلمي عن الحاجات اللي مضايقاكي وتحسي إن فيه حد بيسمعك بجد 🤍 نفسي أكون شخص وجوده يسهّل عليكي يومك، مش يزود عليكي همومه 🌷 بحب لما نقدر نختلف ونتناقش من غير ما كل اختلاف يتحول لمشكلة كبيرة ❤️</p>
+          <p>أكتر حاجة بتخليني أقدّر وجودك هي إحساسي إننا بنتعرف على بعض بصدق يوم بعد يوم 🫶🏻 مش كل حاجة حلوة لازم تتقال في كلام طويل، ساعات الاهتمام البسيط بيقول أكتر من الكلام 🤍 بحب لما نتكلم عن أحلامنا وخططنا، ونشجع بعض إننا نوصل للحاجات اللي بنتمناها ✨ نفسي أفضل أشوفك بتكبري في أحلامك وبتحققي الحاجات اللي بتفرح قلبك ❤️ أنا شايف إن العلاقة الحلوة هي اللي كل واحد فيها يقدر يكون نفسه من غير خوف 🤍 بحب الأوقات اللي بنضحك فيها على حاجات تافهة، وبعدها نفضل نفتكرها ونضحك تاني 😂❤️ يمكن مش بعرف أوصف كل إحساس جوايا، بس بعرف إن وجودك بقى حاجة جميلة في حياتي 🌹</p>
+          <p>لما بيحصل معايا موقف حلو، ساعات بلاقي نفسي بفكر إني عايز أحكيلك عنه ❤️ وبحب لما إنتي كمان تشاركيني تفاصيلك، لأن ده بيخليني أحس إننا قريبين من بعض 🫶🏻 نفسي نعمل ذكريات كتير، مش لازم تكون كبيرة، المهم تكون حقيقية وتخصنا إحنا الاتنين 📸🤍 أنا مقتنع إن الاهتمام مش بكتر الكلام، لكن بإن الواحد يفتكر ويسأل ويسمع ويكون موجود وقت اللزوم ❤️ بحب إنك إنسانة ليكي رأيك وشخصيتك وأحلامك، ونفسي أشوفك دايمًا واثقة من نفسك 🌸 مش عايزك تحسي إنك لازم تكوني مبسوطة طول الوقت عشان تتكلمي معايا، خدي راحتك زي ما إنتي 🤍🫂</p>
+          <p>أجمل إحساس بالنسبالي إننا نكون قريبين من بعض من غير ضغط، ونسيب علاقتنا تكبر بطبيعتها ❤️ نفسي كل يوم نتعلم حاجة عن بعض تخلينا نفهم بعض أكتر ونتعامل مع بعض أحسن 🌷 أنا مش مستني منك كلام كبير، التفاصيل البسيطة الصادقة عندي ليها قيمة كبيرة 🥹❤️ وفي وسط كل انشغالات الدنيا، مبسوط إن لينا وقت بنضحك فيه ونتكلم ونحكي لبعض 🤍 يمكن أجمل حاجة في وجودك إنك مش محتاجة تعملي حاجة مبهرة عشان تفرحيني، أوقات وجودك وكلامك العادي بيكونوا كفاية 😊❤️ أنا بتمنى إن اللي بينا يفضل بسيط وصادق، فيه ضحك واهتمام وتفاهم، وكل واحد فينا يكون مرتاح وهو مع التاني ❤️</p>
+        </div>
+      </article>
+
+      <div class="scroll-cue">
+        انزلي لتحت وشوفي عدادنا وذكرياتنا
+        <span class="scroll-cue-arrow">↓</span>
+      </div>
+
+      <!-- PART 3: Live Relationship Counter Card -->
+      <section class="counter-card">
+        <h2 class="counter-title">من يوم ما بدأت أحلى حكاية • 24.10.2024</h2>
+        <div class="counter-summary-pill" id="c-summary">كل يوم وإحنا أقرب من اللي قبله ❤️</div>
+
+        <div class="counter-grid">
+          <div class="counter-box"><div class="counter-num" id="c-days">--</div><div class="counter-lbl">أيام</div></div>
+          <div class="counter-box"><div class="counter-num" id="c-hours">--</div><div class="counter-lbl">ساعات</div></div>
+          <div class="counter-box"><div class="counter-num" id="c-mins">--</div><div class="counter-lbl">دقائق</div></div>
+          <div class="counter-box"><div class="counter-num" id="c-secs">--</div><div class="counter-lbl">ثواني</div></div>
+        </div>
+
+        <div class="forever-banner">
+          <span>لآخر العمر ∞</span>
+          <span class="forever-heart">❤️</span>
+        </div>
+      </section>
+
+      <!-- PART 4: Winding Golden Thread & Exactly 4 Polaroid Photos -->
+      <section class="memories-timeline" id="timeline-section">
+        <svg class="thread-svg" viewBox="0 0 360 1120" preserveAspectRatio="none" aria-hidden="true">
+          <path id="golden-path"
+            d="M180,0 C310,120 50,240 180,360 C310,480 50,600 180,720 C310,840 50,960 180,1120"
+            fill="none"
+            stroke="#f0c97a"
+            stroke-width="3.2"
+            stroke-linecap="round" />
+        </svg>
+
+        <!-- Polaroid 1 -->
+        <div class="polaroid-item pos-right">
+          <div class="polaroid-card tilt-1" onclick="openLightbox(this)">
+            <span class="thread-knot" aria-hidden="true"></span>
+            <span class="clothespin" aria-hidden="true"></span>
+            <div class="photo-frame">
+              <img src="photo1.jpg" alt="أول بداية حلوة ✨" onerror="handleImgError(this)" />
+              <div class="photo-placeholder">
+                <svg viewBox="0 0 48 48" fill="none" stroke="#f5d98e" stroke-width="2">
+                  <rect x="6" y="12" width="36" height="28" rx="4" />
+                  <circle cx="24" cy="26" r="7" />
+                  <path d="M16 12l3-5h10l3 5" />
+                </svg>
+                <span class="ph-label">أضيفي الصورة الأولى هنا</span>
+                <span class="ph-file">photo1.jpg</span>
+              </div>
+            </div>
+            <div class="polaroid-caption">أول بداية حلوة ✨</div>
+            <div class="polaroid-sub">يوم ما اليوم اتغيّر لونه</div>
+          </div>
+        </div>
+
+        <!-- Polaroid 2 -->
+        <div class="polaroid-item pos-left">
+          <div class="polaroid-card tilt-2" onclick="openLightbox(this)">
+            <span class="thread-knot" aria-hidden="true"></span>
+            <span class="clothespin" aria-hidden="true"></span>
+            <div class="photo-frame">
+              <img src="photo2.jpg" alt="ضحكتك اللي بتهوّن الدنيا 😂❤️" onerror="handleImgError(this)" />
+              <div class="photo-placeholder">
+                <svg viewBox="0 0 48 48" fill="none" stroke="#f5d98e" stroke-width="2">
+                  <rect x="6" y="12" width="36" height="28" rx="4" />
+                  <circle cx="24" cy="26" r="7" />
+                  <path d="M16 12l3-5h10l3 5" />
+                </svg>
+                <span class="ph-label">أضيفي الصورة التانية هنا</span>
+                <span class="ph-file">photo2.jpg</span>
+              </div>
+            </div>
+            <div class="polaroid-caption">ضحكتك اللي بتهوّن الدنيا 😂❤️</div>
+            <div class="polaroid-sub">أحلى صوت في يومي</div>
+          </div>
+        </div>
+
+        <!-- Polaroid 3 -->
+        <div class="polaroid-item pos-right">
+          <div class="polaroid-card tilt-3" onclick="openLightbox(this)">
+            <span class="thread-knot" aria-hidden="true"></span>
+            <span class="clothespin" aria-hidden="true"></span>
+            <div class="photo-frame">
+              <img src="photo3.jpg" alt="تفاصيلنا الصغيرة 🌸" onerror="handleImgError(this)" />
+              <div class="photo-placeholder">
+                <svg viewBox="0 0 48 48" fill="none" stroke="#f5d98e" stroke-width="2">
+                  <rect x="6" y="12" width="36" height="28" rx="4" />
+                  <circle cx="24" cy="26" r="7" />
+                  <path d="M16 12l3-5h10l3 5" />
+                </svg>
+                <span class="ph-label">أضيفي الصورة التالتة هنا</span>
+                <span class="ph-file">photo3.jpg</span>
+              </div>
+            </div>
+            <div class="polaroid-caption">تفاصيلنا الصغيرة 🌸</div>
+            <div class="polaroid-sub">الحاجات اللي بتفضل في البال</div>
+          </div>
+        </div>
+
+        <!-- Polaroid 4 -->
+        <div class="polaroid-item pos-left">
+          <div class="polaroid-card tilt-4" onclick="openLightbox(this)">
+            <span class="thread-knot" aria-hidden="true"></span>
+            <span class="clothespin" aria-hidden="true"></span>
+            <div class="photo-frame">
+              <img src="photo4.jpg" alt="لآخر العمر سوا ∞" onerror="handleImgError(this)" />
+              <div class="photo-placeholder">
+                <svg viewBox="0 0 48 48" fill="none" stroke="#f5d98e" stroke-width="2">
+                  <rect x="6" y="12" width="36" height="28" rx="4" />
+                  <circle cx="24" cy="26" r="7" />
+                  <path d="M16 12l3-5h10l3 5" />
+                </svg>
+                <span class="ph-label">أضيفي الصورة الرابعة هنا</span>
+                <span class="ph-file">photo4.jpg</span>
+              </div>
+            </div>
+            <div class="polaroid-caption">لآخر العمر سوا ∞</div>
+            <div class="polaroid-sub">أمان وونس وحكاية مكملة</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PART 5: Egyptian Closing Message, Shimmering "دوسي هنا" Button & Replay -->
+      <div class="end-seal" aria-hidden="true">❤</div>
+      <section class="closing-card">
+        <h2 class="closing-title">وبس يا ستي.. سنة جديدة وإحنا سوا ✨</h2>
+        <p class="closing-text">وبس يا ستي.. سنة 2026 كانت أحلى بوجودك، وأنا داخل 2027 ومبسوط إنك جنبي. مش عايز من السنة الجديدة حاجة كبيرة، كفاية بس نفضل نضحك بنفس العفوية، نحكي تفاصيل يومنا لبعض من غير ما نشيل هم، ونفضل لبعض الأمان والونس في كل وقت. ربنا يخليكي ليا ويديمك نعمة حلوة في حياتي.. وكل سنة وإنتي دايماً أقرب حد لقلبي، ولآخر العمر سوا ❤️✨</p>
+
+        <a class="yt-btn" id="yt-btn" href="https://youtu.be/SKfi0V8NRhQ?si=6W4Qe8lGwIzxU7lX" target="_blank" rel="noopener noreferrer" onclick="triggerFireworksAt(event)">دوسي هنا</a>
+
+        <div>
+          <label for="env-open" class="replay-btn" onclick="replayEnvelope()">إعادة إغلاق الظرف وفتحه من جديد 💌</label>
+        </div>
+      </section>
+
+      <div class="footer-note">صُنع بحب • رأس السنة 2027</div>
+    </div>
+  </div>
+
+  <!-- Sleek Lightbox Modal -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <button type="button" class="lightbox-close" onclick="closeLightbox()" aria-label="إغلاق">×</button>
+    <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+    <div id="lightbox-cap" class="lightbox-cap"></div>
+  </div>
+
+  <!-- Strict ES5-Only JavaScript (QuickEdit & Chrome 100% Compatible) -->
+  <script>
+    /* 1. Audio Controller (Plays song.mp3 gently on first interaction) */
+    var audioAttempted = false;
+
+    function updateMusicUI(isPlaying) {
+      try {
+        var btn = document.getElementById('music-toggle');
+        if (!btn) return;
+        btn.className = isPlaying ? 'music-btn is-playing' : 'music-btn is-paused';
+      } catch (e) {}
+    }
+
+    function playSongSoftly() {
+      try {
+        var audio = document.getElementById('bg-music');
+        if (!audio) return;
+        audio.volume = 0.72;
+        var res = audio.play();
+        if (res && typeof res.then === 'function') {
+          res.then(function () {
+            updateMusicUI(true);
+          })['catch'](function () {
+            updateMusicUI(false);
+          });
+        } else {
+          updateMusicUI(true);
+        }
+      } catch (e) {
+        updateMusicUI(false);
+      }
+    }
+
+    function toggleMusic(ev) {
+      try {
+        if (ev && ev.stopPropagation) ev.stopPropagation();
+        var audio = document.getElementById('bg-music');
+        if (!audio) return;
+        if (audio.paused) {
+          playSongSoftly();
+        } else {
+          audio.pause();
+          updateMusicUI(false);
+        }
+      } catch (e) {}
+    }
+
+    function onFirstUserTouch() {
+      try {
+        if (!audioAttempted) {
+          audioAttempted = true;
+          playSongSoftly();
+        }
+      } catch (e) {}
+    }
+
+    /* 2. Lightweight ES5 Canvas Particle Engine (Sparks, Petals, Hearts & Fireworks) */
+    var fxCanvas = null;
+    var fxCtx = null;
+    var particles = [];
+    var fxRunning = false;
+
+    function initCanvas() {
+      try {
+        fxCanvas = document.getElementById('fx-canvas');
+        if (!fxCanvas || !fxCanvas.getContext) return;
+        fxCtx = fxCanvas.getContext('2d');
+        resizeCanvas();
+      } catch (e) {}
+    }
+
+    function resizeCanvas() {
+      try {
+        if (!fxCanvas) return;
+        fxCanvas.width = window.innerWidth || 360;
+        fxCanvas.height = window.innerHeight || 640;
+      } catch (e) {}
+    }
+
+    function spawnBurst(x, y, count) {
+      try {
+        if (!fxCtx) initCanvas();
+        if (!fxCtx) return;
+        var colors = ['#f5d98e', '#f0c97a', '#d6283c', '#ff99a8', '#fff4d6'];
+        var shapes = ['heart', 'circle', 'star'];
+        for (var i = 0; i < count; i++) {
+          var angle = Math.random() * Math.PI * 2;
+          var speed = 2.2 + Math.random() * 5.8;
+          particles.push({
+            x: x,
+            y: y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 1.6,
+            life: 1,
+            decay: 0.012 + Math.random() * 0.015,
+            size: 4 + Math.random() * 6,
+            color: colors[i % colors.length],
+            shape: shapes[i % shapes.length]
+          });
+        }
+        if (!fxRunning) {
+          fxRunning = true;
+          stepCanvas();
+        }
+      } catch (e) {}
+    }
+
+    function drawMiniHeart(ctx, x, y, s, color) {
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.moveTo(x, y + s * 0.3);
+      ctx.bezierCurveTo(x, y, x - s * 0.6, y, x - s * 0.6, y + s * 0.35);
+      ctx.bezierCurveTo(x - s * 0.6, y + s * 0.7, x, y + s * 0.95, x, y + s * 1.15);
+      ctx.bezierCurveTo(x, y + s * 0.95, x + s * 0.6, y + s * 0.7, x + s * 0.6, y + s * 0.35);
+      ctx.bezierCurveTo(x + s * 0.6, y, x, y, x, y + s * 0.3);
+      ctx.fill();
+    }
+
+    function stepCanvas() {
+      try {
+        if (!fxCtx || !fxCanvas) {
+          fxRunning = false;
+          return;
+        }
+        fxCtx.clearRect(0, 0, fxCanvas.width, fxCanvas.height);
+        var alive = [];
+        for (var i = 0; i < particles.length; i++) {
+          var p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.09;
+          p.life -= p.decay;
+          if (p.life > 0) {
+            fxCtx.save();
+            fxCtx.globalAlpha = p.life;
+            if (p.shape === 'heart') {
+              drawMiniHeart(fxCtx, p.x, p.y, p.size, p.color);
+            } else {
+              fxCtx.fillStyle = p.color;
+              fxCtx.beginPath();
+              fxCtx.arc(p.x, p.y, p.size * 0.5, 0, Math.PI * 2);
+              fxCtx.fill();
+            }
+            fxCtx.restore();
+            alive.push(p);
+          }
+        }
+        particles = alive;
+        if (particles.length > 0) {
+          setTimeout(stepCanvas, 16);
+        } else {
+          fxCtx.clearRect(0, 0, fxCanvas.width, fxCanvas.height);
+          fxRunning = false;
+        }
+      } catch (e) {
+        fxRunning = false;
+      }
+    }
+
+    /* 3. Envelope Open Handler (Audio + Wax Seal Spark Burst) */
+    function handleEnvelopeOpen(ev) {
+      try {
+        onFirstUserTouch();
+        var seal = document.getElementById('wax-seal');
+        var x = (window.innerWidth || 360) / 2;
+        var y = (window.innerHeight || 640) * 0.38;
+        if (seal && seal.getBoundingClientRect) {
+          var rect = seal.getBoundingClientRect();
+          if (rect.width > 0) {
+            x = rect.left + rect.width / 2;
+            y = rect.top + rect.height / 2;
+          }
+        }
+        spawnBurst(x, y, 42);
+        setTimeout(function () {
+          try {
+            initGoldenThread();
+            updateGoldenThread();
+          } catch (err) {}
+        }, 250);
+      } catch (e) {}
+    }
+
+    function replayEnvelope() {
+      try {
+        if (window.scrollTo) window.scrollTo(0, 0);
+      } catch (e) {}
+    }
+
+    function triggerFireworksAt(ev) {
+      try {
+        var btn = document.getElementById('yt-btn');
+        var x = (window.innerWidth || 360) / 2;
+        var y = (window.innerHeight || 640) * 0.7;
+        if (btn && btn.getBoundingClientRect) {
+          var r = btn.getBoundingClientRect();
+          x = r.left + r.width / 2;
+          y = r.top + r.height / 2;
+        }
+        spawnBurst(x, y, 48);
+        setTimeout(function () { spawnBurst(x - 65, y - 45, 26); }, 180);
+        setTimeout(function () { spawnBurst(x + 65, y - 45, 26); }, 320);
+      } catch (e) {}
+    }
+
+    /* 4. Live Relationship Counter Since October 24, 2024 00:00:00 */
+    function pad2(n) {
+      return n < 10 ? '0' + n : '' + n;
+    }
+
+    function updateCounter() {
+      try {
+        var start = new Date(2024, 9, 24, 0, 0, 0);
+        var now = new Date();
+        if (now.getTime() < start.getTime()) return;
+        var diff = now.getTime() - start.getTime();
+        var totalDays = Math.floor(diff / 86400000);
+        var hours = Math.floor((diff % 86400000) / 3600000);
+        var mins = Math.floor((diff % 3600000) / 60000);
+        var secs = Math.floor((diff % 60000) / 1000);
+
+        var dEl = document.getElementById('c-days');
+        var hEl = document.getElementById('c-hours');
+        var mEl = document.getElementById('c-mins');
+        var sEl = document.getElementById('c-secs');
+        if (dEl) dEl.innerHTML = '' + totalDays;
+        if (hEl) hEl.innerHTML = pad2(hours);
+        if (mEl) mEl.innerHTML = pad2(mins);
+        if (sEl) sEl.innerHTML = pad2(secs);
+
+        var summaryEl = document.getElementById('c-summary');
+        if (summaryEl) {
+          var years = Math.floor(totalDays / 365);
+          var remDays = totalDays - (years * 365);
+          var months = Math.floor(remDays / 30);
+          var label = '';
+          if (years >= 2) {
+            label = 'سنتين';
+          } else if (years === 1) {
+            label = 'سنة';
+          }
+          if (months > 0) {
+            label = label + (label ? ' و ' : '') + months + ' شهور';
+          }
+          if (label) {
+            summaryEl.innerHTML = label + ' من أجمل أيام عمري ❤️';
+          }
+        }
+      } catch (e) {}
+    }
+
+    /* 5. Scroll-Drawn SVG Golden Thread */
+    var threadLength = 0;
+
+    function initGoldenThread() {
+      try {
+        var path = document.getElementById('golden-path');
+        if (!path || typeof path.getTotalLength !== 'function') return;
+        threadLength = path.getTotalLength();
+        if (threadLength > 0) {
+          path.style.strokeDasharray = threadLength;
+          path.style.strokeDashoffset = threadLength * 0.15;
+        }
+      } catch (e) {}
+    }
+
+    function updateGoldenThread() {
+      try {
+        var path = document.getElementById('golden-path');
+        var sec = document.getElementById('timeline-section');
+        if (!path || !sec || !threadLength) return;
+        var rect = sec.getBoundingClientRect();
+        var winH = window.innerHeight || 640;
+        var progress = (winH * 0.85 - rect.top) / (rect.height + winH * 0.25);
+        if (progress < 0.12) progress = 0.12;
+        if (progress > 1) progress = 1;
+        path.style.strokeDashoffset = threadLength * (1 - progress);
+      } catch (e) {}
+    }
+
+    /* 6. Image Fallback & Lightbox Modal */
+    function handleImgError(img) {
+      try {
+        img.style.display = 'none';
+        var parent = img.parentNode;
+        if (parent) {
+          var ph = parent.querySelector('.photo-placeholder');
+          if (ph) ph.style.display = 'flex';
+        }
+      } catch (e) {}
+    }
+
+    function openLightbox(card) {
+      try {
+        onFirstUserTouch();
+        var img = card.querySelector('img');
+        if (!img || img.style.display === 'none' || !img.complete || img.naturalWidth === 0) return;
+        var lb = document.getElementById('lightbox');
+        var lbImg = document.getElementById('lightbox-img');
+        var lbCap = document.getElementById('lightbox-cap');
+        var cap = card.querySelector('.polaroid-caption');
+        lbImg.src = img.src;
+        lbCap.innerHTML = cap ? cap.innerHTML : '';
+        lb.className = 'lightbox is-open';
+      } catch (e) {}
+    }
+
+    function closeLightbox() {
+      try {
+        var lb = document.getElementById('lightbox');
+        if (lb) lb.className = 'lightbox';
+      } catch (e) {}
+    }
+
+    /* 7. Safe Bootstrap */
+    try {
+      initCanvas();
+      updateCounter();
+      setInterval(updateCounter, 1000);
+      if (window.addEventListener) {
+        window.addEventListener('resize', resizeCanvas, false);
+        window.addEventListener('scroll', updateGoldenThread, false);
+        document.addEventListener('touchstart', onFirstUserTouch, false);
+        document.addEventListener('click', onFirstUserTouch, false);
+      }
+    } catch (e) {}
+  </script>
+</body>
+</html>
+```
